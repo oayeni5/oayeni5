@@ -24,10 +24,13 @@ My experience includes preparing analysis-ready datasets, building analytic coho
 
 ## 💻 Featured Projects
 
-Projects coming soon!
+### 📊 [Liver Transplant Outcomes: R Survival Analysis Workflow](https://github.com/oayeni5/liver-transplant-survival-analysis)
 
-- **Liver Transplant Survival Analysis — R**
-- **Healthcare Data Preparation & Analysis — SQL**
+R-based healthcare analytics project demonstrating analytic cohort development, data quality checks, descriptive statistics, Kaplan-Meier survival analysis, and Cox proportional hazards regression using synthetic data.
+
+### 🗃️ Healthcare Data Preparation & Analysis — SQL
+
+Coming soon.
 
 ## 🌱 Currently
 
