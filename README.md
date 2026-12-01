@@ -1,55 +1,17 @@
 # Hi, I am Kemi 👋🏾
 
-I recently completed my Master of Public Health in Biostatistics and Epidemiology at the University of Southern California. I have experience working with healthcare and clinical research data and enjoy using data to answer meaningful research questions.
+I have an MPH in Epidemiology and Biostatistics from the University of Southern California. At Keck Medicine of USC, I prepared and validated analysis datasets, conducted survival analyses, and created tables and figures for clinical outcomes research.
 
-My experience includes preparing analysis-ready datasets, building analytic cohorts, performing data quality checks, conducting statistical analyses, and communicating results with researchers and healthcare professionals.
+My background also includes healthcare operations and residential care administration. I use SAS, R, SQL, Stata, and Excel to prepare data, check results, and answer questions about clinical outcomes and healthcare operations.
 
-## 🛠️ Tools I Use
+## Featured projects
 
-- SAS
-- R
-- SQL
-- Microsoft Excel
-- Power BI
+### [SBP-101 | Clinical Trial Programming in R and SQL](https://github.com/oayeni5/SBP-101-clinical-trial-r-sql)
+Built five practice SDTM datasets and two ADaM analysis datasets for a synthetic trial. Ran a baseline-adjusted efficacy analysis in R and independently verified the Week 12 endpoint in SQL for all 120 participants.
 
-## 📊 Statistical & Research Experience
-
-- Data Cleaning and Validation
-- Descriptive Statistics
-- Kaplan-Meier Survival Analysis
-- Log-rank Tests
-- Cox Proportional Hazards Regression
-- Clinical Outcomes Research
-- Healthcare and Registry Data Analysis
-
-## 💻 Featured Projects
-
-### 📊 [Liver Transplant Outcomes: R Survival Analysis Workflow](https://github.com/oayeni5/liver-transplant-survival-analysis)
-
-R-based healthcare analytics project demonstrating analytic cohort development, data quality checks, descriptive statistics, Kaplan-Meier survival analysis, and Cox proportional hazards regression using synthetic data.
-
-### 🗃️ Healthcare Data Preparation & Analysis — SQL
-
-Coming soon.
-
-## 🌱 Currently
-
-I am continuing to strengthen my R and SQL skills while pursuing opportunities in biostatistics, healthcare data analytics, and clinical research.
+### [Liver Transplant Outcomes | Survival Analysis in R](https://github.com/oayeni5/liver-transplant-survival-analysis)
+Built an analysis cohort from synthetic data and used Kaplan–Meier analysis, log-rank tests, and Cox regression to examine graft outcomes after liver retransplantation.
 
 ## 📫 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/kemia26)
-<!--
-**oayeni5/oayeni5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
