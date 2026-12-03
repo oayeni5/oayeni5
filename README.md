@@ -6,10 +6,10 @@ My background also includes healthcare operations and residential care administr
 
 ## Skills
 
-- **Data preparation and validation** — Cleaning data, joining tables, building analysis cohorts, creating variables, and checking results.
-- **Statistical analysis** — Descriptive statistics, survival analysis, Cox regression, and analysis of covariance.
-- **Clinical trial programming practice** — SDTM and ADaM dataset development, mapping specifications, analysis populations, and traceability.
-- **Reporting and visualization** — R figures, SAS tables and graphics, PDF reports, and Tableau Public charts.
+- **Data preparation and validation** - Cleaning data, joining tables, building analysis cohorts, creating variables, and checking results.
+- **Statistical analysis** - Descriptive statistics, survival analysis, Cox regression, and analysis of covariance.
+- **Clinical trial programming practice** - SDTM and ADaM dataset development, mapping specifications, analysis populations, and traceability.
+- **Reporting and visualization** - R figures, SAS tables and graphics, PDF reports, and Tableau Public charts.
 - **Tools** — SAS, R, SQL, SQLite, Stata, Excel, and Tableau Public.
 
 ## Featured Projects
